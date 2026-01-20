@@ -3,7 +3,7 @@ package com.checkout.payment.gateway.dto;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import java.io.Serializable;
 
-public class PostPaymentRequest implements Serializable {
+public class PostPaymentRequest {
 
   @JsonProperty("card_number_last_four")
   private int cardNumberLastFour;
